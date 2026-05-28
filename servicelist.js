@@ -19,7 +19,7 @@ export const services = [
         name: "Specialized Stucco & Plastering",
         description: "Professional application and repair of traditional and modern stucco finishes, including color matching and texture restoration to ensure a seamless, breathable, and moisture-resistant exterior.",
         category: "Exterior Building Envelopes & Protection",
-        bgUrl: "./Assets/Stacco_after.jpeg"
+        bgUrl: "./Assets/outdoor_living_after.jpeg"
     },
     {
         id: "4",
