@@ -885,6 +885,27 @@ footer .info{
         animation: throb ease-in 2s 4;
     }
 
+    .hero {
+        height: auto;
+        min-height: 100dvh;          /* dvh = actual visible viewport in Safari */
+        margin-top: 130px;            /* enough to clear the mobile header */
+        justify-content: flex-start;  /* stop centering — let content flow top-down */
+        padding-bottom: 40px;
+    }
+
+    .hero .hook {
+        font-size: 2.6rem;
+        line-height: 1.15;
+    }
+
+    .hero .desc {
+        font-size: 1.4rem;
+    }
+
+    .cta {
+        margin-bottom: 40px;          /* was 150px — that's what pushed CTAs off-screen */
+    }
+
     /* ── services: mobile carousel ── */
     .services {
         height: auto;
