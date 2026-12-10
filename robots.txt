@@ -7,4 +7,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: http://www.edmoelite.com/sitemap.xml
+Sitemap: https://www.edmoelite.com/sitemap.xml

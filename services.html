@@ -6,6 +6,7 @@
     <title>Services | Quality Roofing, Remodelling, Wood Restoration, Stucco and Plastering!</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="service-page.css">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 
     <meta name="description" content="Discover professional property care services from EdMo Elite Property Care LLC, including roofing, flooring, remodeling, masonry, stucco, siding, bathroom renovations, and hardscaping." />
@@ -79,6 +80,25 @@
         <!-- Pagination -->
         <div class="pagination" id="pagination"></div>
 
+        <!-- SERVICE-LINKS:START (generated) -->
+        <nav class="service-directory" aria-label="All services">
+            <h2>Browse our services</h2>
+            <ul>
+                <li><a href="services/roofing-contractor-marietta-ga.html">Roof Repair &amp; Roof Replacement</a></li>
+                <li><a href="services/house-painting-marietta-ga.html">Interior &amp; Exterior House Painting</a></li>
+                <li><a href="services/stucco-repair-marietta-ga.html">Stucco Repair &amp; Plastering</a></li>
+                <li><a href="services/wood-rot-repair-marietta-ga.html">Wood Rot, Fascia &amp; Soffit Repair</a></li>
+                <li><a href="services/siding-installation-marietta-ga.html">Siding Installation &amp; Replacement</a></li>
+                <li><a href="services/bathroom-remodeling-marietta-ga.html">Bathroom Remodeling</a></li>
+                <li><a href="services/hardwood-flooring-marietta-ga.html">Hardwood Floor Installation &amp; Refinishing</a></li>
+                <li><a href="services/tile-installation-marietta-ga.html">Tile Installation &amp; Stair Tiling</a></li>
+                <li><a href="services/deck-builder-marietta-ga.html">Deck Building &amp; Deck Repair</a></li>
+                <li><a href="services/masonry-contractor-marietta-ga.html">Masonry &amp; Brickwork</a></li>
+                <li><a href="services/concrete-contractor-marietta-ga.html">Concrete Driveways, Walkways &amp; Retaining Walls</a></li>
+            </ul>
+        </nav>
+        <!-- SERVICE-LINKS:END -->
+
     </div>
 
     <!-- ── Footer ─────────────────────────────────────────────────────────── -->
@@ -126,6 +146,7 @@
 
     <script type="module">
         import { services } from "./servicelist.js";
+        import { serviceUrls } from "./service-slugs.js";
 
         // ── Hamburger (mobile) ────────────────────────────────────────────────
         const hamburger = document.getElementById("hamburger-icon");
@@ -318,7 +339,8 @@
             } else {
                 slice.forEach(({ service: s }, i) => {
                     const globalIdx = services.indexOf(s) + 1;
-                    const card = document.createElement("div");
+                    const card = document.createElement(serviceUrls[s.id] ? "a" : "div");
+                    if (serviceUrls[s.id]) card.href = serviceUrls[s.id];
                     card.className = "service-card";
                     card.style.animationDelay = (i * 0.05) + "s";
                     card.innerHTML =
